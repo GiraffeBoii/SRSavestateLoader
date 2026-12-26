@@ -2,7 +2,7 @@
 Installation
 ---
 1. Download and install [UMF](https://umodframework.com/download).
-2. Download the [latest release](https://placeholder.com/releases) of this mod.
+2. Download the [latest release]([https://placeholder.com/releases](https://github.com/GiraffeBoii/SRSavestateLoader/releases/latest)) of this mod.
 3. Place the downloaded .umfmod file in the uModFrameork/Mods folder of the directory where UMF is installed.
 4. Run the game.
 
